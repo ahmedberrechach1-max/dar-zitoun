@@ -2,14 +2,17 @@
 
 Concept project: fictional Moroccan restaurant, built for a portfolio.
 
-- Static site (HTML, CSS, JavaScript). No server needed.
+Live: https://ahmedberrechach1-max.github.io/dar-zitoun/
+
+- Static site (HTML, CSS, JavaScript). No build step, served from the repository root.
 - Languages: French, English, Arabic (RTL). The choice is remembered.
 - Menu tabs, opening hours with live open/closed status, map, WhatsApp booking.
+- Booking opens WhatsApp on +212 694 136 313 with the reservation text pre-filled.
 
-## Before publishing
+## Credits
 
-1. Open `script.js` and change `WHATSAPP_NUMBER` (international format, no `+`).
-2. Add your photos in the `images/` folder: `hero.jpg` (1200×1500) and `interior.jpg` (1200×900). Until a file exists, a labelled placeholder is shown.
-3. Replace the map embed in `index.html` (`<iframe>` in the "find" section) with your real location.
-
-Free hosting: drag this folder to Netlify Drop, or push it to GitHub Pages.
+- Hero photo: "Restaurant Dar Essalam in Marrakesh, Morocco", Pexels (free to use, no attribution required).
+  https://www.pexels.com/photo/restaurant-dar-essalam-in-marrakesh-morocco-13474328/
+- Interior photo: "Interior of the Riad Palais Sebban, Marrakesh, Morocco", Pexels (free to use, no attribution required).
+  https://www.pexels.com/photo/interior-of-the-riad-palais-sebban-marrakesh-morocco-15531325/
+- The restaurant, its address and its prices are fictional.
