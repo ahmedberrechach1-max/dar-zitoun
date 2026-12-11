@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  // Replace with the real number (international format, no + or spaces)
-  const WHATSAPP_NUMBER = '212600000000';
+  // Restaurant WhatsApp number (international format, no + or spaces)
+  const WHATSAPP_NUMBER = '212694136313';
 
   const T = {
     fr: {
@@ -173,7 +173,7 @@
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     $$('[data-i18n]').forEach((el) => { if (typeof t[el.dataset.i18n] === 'string') el.textContent = t[el.dataset.i18n]; });
     $$('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-    document.title = 'Dar Zitoun | Concept project';
+    document.title = 'Dar Zitoun | Restaurant marocain à Marrakech (concept)';
     try { localStorage.setItem('dz-lang', lang); } catch (e) {}
     renderMenu();
     renderHours();
@@ -239,3 +239,4 @@
   applyLang(lang);
   setInterval(renderStatus, 60000);
 })();
+
