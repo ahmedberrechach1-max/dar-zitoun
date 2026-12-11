@@ -18,7 +18,9 @@
       find_note: 'À deux minutes à pied de la place, ruelle avec la porte verte.',
       book_title: 'Réserver par WhatsApp', book_sub: 'Remplis le formulaire, WhatsApp s\'ouvre avec ton message prêt à envoyer.',
       f_name: 'Nom', f_date: 'Date', f_time: 'Heure', f_guests: 'Personnes', f_note: 'Précisions (optionnel)',
-      f_send: 'Envoyer sur WhatsApp',
+      f_send: 'Me contacter sur WhatsApp',
+      notice: 'Démo : projet de démonstration pour un restaurant fictif. Rien n\'est réservé, rien n\'est envoyé, et ce que tu saisis reste dans ton navigateur.',
+      book_demo: 'Démo : ce numéro est celui de l\'auteur du site, pas d\'un restaurant. Le bouton sert à demander ce genre de site.',
       concept: 'Concept project : restaurant fictif créé pour un portfolio.',
       days: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'],
       open_now: 'Ouvert maintenant, jusqu\'à ', closed_now: 'Fermé, ouvre ', closed_today: 'Fermé aujourd\'hui', tomorrow: 'demain à ', today_at: 'aujourd\'hui à ',
@@ -26,7 +28,7 @@
       err_required: 'Remplis le nom, la date et l\'heure pour continuer.',
       err_past: 'Choisis une date à partir d\'aujourd\'hui.',
       err_closed: 'Le restaurant est fermé ce jour-là. Choisis une autre date.',
-      wa_text: (d) => `Bonjour Dar Zitoun, je voudrais réserver une table.\nNom : ${d.name}\nDate : ${d.date}\nHeure : ${d.time}\nPersonnes : ${d.guests}${d.note ? '\nPrécisions : ' + d.note : ''}`
+      wa_text: (d) => `Bonjour, je viens de tester la démo Dar Zitoun. Message de test, aucune réservation réelle.\nNom : ${d.name}\nDate : ${d.date}\nHeure : ${d.time}\nPersonnes : ${d.guests}${d.note ? '\nPrécisions : ' + d.note : ''}`
     },
     en: {
       nav_menu: 'Menu', nav_hours: 'Hours', nav_find: 'Find us', nav_book: 'Book',
@@ -41,7 +43,9 @@
       find_note: 'Two minutes on foot from the square, down the alley with the green door.',
       book_title: 'Book on WhatsApp', book_sub: 'Fill in the form and WhatsApp opens with your message ready to send.',
       f_name: 'Name', f_date: 'Date', f_time: 'Time', f_guests: 'Guests', f_note: 'Notes (optional)',
-      f_send: 'Send on WhatsApp',
+      f_send: 'Message me on WhatsApp',
+      notice: 'Demo: this is a demonstration project for a fictional restaurant. Nothing is booked, nothing is sent, and what you type stays in your browser.',
+      book_demo: 'Demo: this number belongs to the person who built the site, not to a restaurant. The button is for asking about this kind of site.',
       concept: 'Concept project: a fictional restaurant made for a portfolio.',
       days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
       open_now: 'Open now, until ', closed_now: 'Closed, opens ', closed_today: 'Closed today', tomorrow: 'tomorrow at ', today_at: 'today at ',
@@ -49,7 +53,7 @@
       err_required: 'Fill in your name, the date and the time to continue.',
       err_past: 'Pick a date from today onwards.',
       err_closed: 'We are closed that day. Pick another date.',
-      wa_text: (d) => `Hello Dar Zitoun, I would like to book a table.\nName: ${d.name}\nDate: ${d.date}\nTime: ${d.time}\nGuests: ${d.guests}${d.note ? '\nNotes: ' + d.note : ''}`
+      wa_text: (d) => `Hello, I just tried the Dar Zitoun demo. Test message, no real booking.\nName: ${d.name}\nDate: ${d.date}\nTime: ${d.time}\nGuests: ${d.guests}${d.note ? '\nNotes: ' + d.note : ''}`
     },
     ar: {
       nav_menu: 'القائمة', nav_hours: 'أوقات العمل', nav_find: 'العنوان', nav_book: 'احجز',
@@ -64,7 +68,9 @@
       find_note: 'على بعد دقيقتين مشي من الساحة، في الزنقة اللي فيها الباب الأخضر.',
       book_title: 'احجز عبر واتساب', book_sub: 'عمّر الاستمارة وواتساب غادي يتحل بالرسالة واجدة للإرسال.',
       f_name: 'الاسم', f_date: 'التاريخ', f_time: 'الساعة', f_guests: 'عدد الأشخاص', f_note: 'ملاحظات (اختياري)',
-      f_send: 'أرسل عبر واتساب',
+      f_send: 'تواصل معي على واتساب',
+      notice: 'تجريبي: مشروع عرض لمطعم وهمي. لا حجز ولا إرسال، وما تكتبه يبقى في متصفحك.',
+      book_demo: 'تجريبي: هذا الرقم يعود لصاحب الموقع وليس لمطعم. الزر للاستفسار عن هذا النوع من المواقع.',
       concept: 'مشروع تصوري: مطعم وهمي تم إنشاؤه لأجل البورتفوليو.',
       days: ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'],
       open_now: 'مفتوح دابا، حتى ', closed_now: 'مغلق، كيحل ', closed_today: 'مغلق اليوم', tomorrow: 'غدا على ', today_at: 'اليوم على ',
@@ -72,7 +78,7 @@
       err_required: 'عمّر الاسم والتاريخ والساعة باش تكمل.',
       err_past: 'اختار تاريخ من اليوم فما فوق.',
       err_closed: 'المطعم مغلق فهاد النهار. اختار تاريخ آخر.',
-      wa_text: (d) => `السلام عليكم دار الزيتون، بغيت نحجز طاولة.\nالاسم: ${d.name}\nالتاريخ: ${d.date}\nالساعة: ${d.time}\nعدد الأشخاص: ${d.guests}${d.note ? '\nملاحظات: ' + d.note : ''}`
+      wa_text: (d) => `السلام، جربت للتو عرض دار الزيتون التجريبي. رسالة اختبار، بلا حجز حقيقي.\nالاسم: ${d.name}\nالتاريخ: ${d.date}\nالساعة: ${d.time}\nعدد الأشخاص: ${d.guests}${d.note ? '\nملاحظات: ' + d.note : ''}`
     }
   };
 
