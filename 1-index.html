@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dar Zitoun | Mediterranean kitchen in Marrakech</title>
+<meta name="description" content="Dar Zitoun, a Mediterranean kitchen in a restored riad in Marrakech: charcoal-grilled fish, garden mezze and mint tea. Sample site.">
+<meta name="theme-color" content="#06222b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0a1a1f; --deep:#06222b; --sea:#0d4a5a; --teal:#178396;
+    --gold:#d9a545; --gold-soft:#f0d9a8; --cream:#fbf7ef; --sand:#f1e7d6;
+    --muted:#5d6b70; --wa:#25d366; --wa-dark:#128c4a;
+    --shadow:0 18px 40px -24px rgba(6,34,43,.55); --radius:18px; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--deep);color:var(--cream);font-family:'Cairo',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  .eyebrow{margin:0 0 10px;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  h1,h2,h3{font-family:'Amiri',Georgia,serif;font-weight:700;line-height:1.15;margin:0}
+  h1{font-size:clamp(2.3rem,6vw,4.1rem)}
+  h2{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+  h3{font-size:1.15rem;font-family:'Cairo',sans-serif;font-weight:800}
+  .lede{font-size:clamp(1rem,1.6vw,1.15rem);color:#d7e3e5;max-width:34em;margin:16px 0 0}
+  .btn{display:inline-flex;align-items:center;gap:9px;border:0;border-radius:999px;padding:13px 22px;font-family:'Cairo',sans-serif;font-weight:700;font-size:.95rem;text-decoration:none;cursor:pointer}
+  .btn-wa{background:var(--wa);color:#06230f}
+  .btn-ghost{background:transparent;color:var(--cream);border:1px solid rgba(251,247,239,.4)}
+  .btn svg{width:19px;height:19px}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:40;background:rgba(6,34,43,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(251,247,239,.1)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+  .brand{display:flex;flex-direction:column;line-height:1.1;text-decoration:none}
+  .brand b{font-family:'Amiri',serif;font-size:1.32rem;letter-spacing:.02em}
+  .brand span{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .nav-links{display:flex;gap:22px;font-size:.9rem}
+  .nav-links a{text-decoration:none;color:#cfdde0}
+  .nav-links a:hover{color:var(--gold)}
+  .badge{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(217,165,69,.55);color:var(--gold-soft);border-radius:999px;padding:5px 11px}
+  @media(max-width:720px){.nav-links{display:none}}
+
+  /* hero */
+  .hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+  .hero-bg:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,34,43,.55) 0%,rgba(6,34,43,.35) 40%,rgba(6,34,43,.94) 100%)}
+  .hero-in{position:relative;padding:120px 22px 64px;max-width:var(--max);margin:0 auto;width:100%}
+  .hero-brand{margin:0 0 14px;font-size:.82rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-soft)}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .hero-note{display:flex;align-items:center;gap:9px;margin:22px 0 0;font-size:.9rem;color:#c6d6d9}
+  .dot-live{width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.18)}
+
+  /* sections */
+  .section{padding:74px 0}
+  .section.alt{background:var(--ink)}
+  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px}
+  .section-head p{margin:8px 0 0;color:#a9bcc0;max-width:36em}
+  .rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:0 0 34px}
+
+  /* menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .menu-card{background:linear-gradient(180deg,rgba(251,247,239,.06),rgba(251,247,239,.02));border:1px solid rgba(251,247,239,.13);border-radius:var(--radius);padding:22px}
+  .menu-card h3{color:var(--gold);margin-bottom:14px;letter-spacing:.02em}
+  .dish{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(251,247,239,.12);font-size:.94rem}
+  .dish:last-child{border-bottom:0}
+  .dish em{font-style:normal;color:#9fb2b6;display:block;font-size:.82rem}
+  .price{color:var(--gold-soft);white-space:nowrap;font-weight:600}
+  @media(max-width:860px){.menu-grid{grid-template-columns:1fr}}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+  .shot{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .shot:hover img{transform:scale(1.03)}
+  .shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;font-size:.84rem;color:#e9f1f2;background:linear-gradient(180deg,transparent,rgba(6,34,43,.85))}
+  @media(max-width:720px){.gallery{grid-template-columns:1fr}}
+
+  /* visit */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .panel{background:rgba(251,247,239,.05);border:1px solid rgba(251,247,239,.12);border-radius:var(--radius);padding:26px}
+  .panel p{margin:0 0 10px;color:#c6d6d9}
+  .hours{list-style:none;margin:14px 0 0;padding:0}
+  .hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed rgba(251,247,239,.12);font-size:.94rem}
+  .hours li:last-child{border-bottom:0}
+  .hours b{color:var(--gold-soft);font-weight:600}
+  .map-link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--gold);text-decoration:none;font-weight:600;font-size:.92rem}
+  @media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+
+  /* reviews */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .quote{background:rgba(251,247,239,.05);border:1px solid rgba(251,247,239,.12);border-radius:var(--radius);padding:22px}
+  .quote p{margin:0 0 14px;color:#dbe7e9;font-size:.95rem}
+  .quote b{color:var(--gold-soft);font-size:.85rem;letter-spacing:.04em}
+  .stars{color:var(--gold);letter-spacing:.18em;font-size:.85rem;margin-bottom:10px}
+  @media(max-width:860px){.reviews{grid-template-columns:1fr}}
+
+  /* book */
+  .book{background:linear-gradient(135deg,var(--sea),var(--deep) 70%);text-align:center}
+  .book h2{margin-bottom:12px}
+  .book p{color:#cfdde0;margin:0 auto 26px;max-width:32em}
+  .book-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  footer{background:var(--ink);padding:34px 0 96px;font-size:.84rem;color:#8fa3a7}
+  .foot-in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+  .foot-in a{text-decoration:none;color:#c6d6d9}
+
+  /* mobile bar */
+  .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:10px;padding:10px 14px;background:rgba(6,34,43,.96);border-top:1px solid rgba(251,247,239,.12)}
+  .mobile-bar .btn{flex:1;justify-content:center;padding:12px 10px;font-size:.9rem}
+  @media(max-width:720px){.mobile-bar{display:flex}footer{padding-bottom:96px}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><b>Dar Zitoun</b><span>Mediterranean kitchen</span></a>
+    <nav class="nav-links">
+      <a href="#menu">Menu</a>
+      <a href="#gallery">The riad</a>
+      <a href="#visit">Visit</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <span class="badge">Demo site</span>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg"><img src="images/hero.jpg" alt="The dining hall at Dar Zitoun"></div>
+  <div class="hero-in">
+    <p class="hero-brand">Marrakech &middot; Medina</p>
+    <p class="eyebrow">Mediterranean kitchen</p>
+    <h1>A table under the olive tree</h1>
+    <p class="lede">Charcoal-grilled fish, garden mezze and mint tea, served in a restored riad five minutes from Jemaa el-Fna.</p>
+    <div class="hero-actions">
+      <a class="btn btn-wa" href="https://wa.me/212694136313" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+        Book a table on WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#menu">See the menu</a>
+    </div>
+    <p class="hero-note"><span class="dot-live" aria-hidden="true"></span> Open daily &middot; 12:00 to 23:00</p>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">The menu</p>
+        <h2>Cooked over charcoal, seasoned with the garden</h2>
+        <p>Prices in dirhams. The menu changes with what the market brings in that morning.</p>
+      </div>
+    </div>
+    <div class="rule"></div>
+    <div class="menu-grid">
+      <article class="menu-card">
+        <h3>Mezze</h3>
+        <div class="dish"><div>Olives from the Atlas<em>marinated with orange peel and cumin</em></div><span class="price">45</span></div>
+        <div class="dish"><div>Za&rsquo;louk<em>grilled aubergine, tomato, coriander</em></div><span class="price">55</span></div>
+        <div class="dish"><div>Briouat<em>three parcels, goat cheese and honey</em></div><span class="price">65</span></div>
+        <div class="dish"><div>Harira<em>the house soup, lemon on the side</em></div><span class="price">40</span></div>
+      </article>
+      <article class="menu-card">
+        <h3>From the grill</h3>
+        <div class="dish"><div>Sea bream, whole<em>charcoal grilled, chermoula</em></div><span class="price">160</span></div>
+        <div class="dish"><div>Lamb shoulder<em>slow cooked seven hours, cumin salt</em></div><span class="price">190</span></div>
+        <div class="dish"><div>Chicken skewers<em>yoghurt, preserved lemon</em></div><span class="price">120</span></div>
+        <div class="dish"><div>Vegetable tagine<em>saffron, green olives, bread</em></div><span class="price">110</span></div>
+      </article>
+      <article class="menu-card">
+        <h3>Sweet &amp; tea</h3>
+        <div class="dish"><div>Orange blossom cake<em>almond, a spoon of cream</em></div><span class="price">50</span></div>
+        <div class="dish"><div>Pastilla au lait<em>crisp pastry, milk custard</em></div><span class="price">55</span></div>
+        <div class="dish"><div>Mint tea<em>poured from height, the house way</em></div><span class="price">25</span></div>
+        <div class="dish"><div>Spiced coffee<em>cardamom, cinnamon</em></div><span class="price">22</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">The riad</p>
+        <h2>A courtyard, a fountain, forty seats</h2>
+        <p>Built as a family house in the 1930s, opened as a kitchen in 2024. The zellige floor is the original one.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <figure class="shot"><img src="images/hero.jpg" alt="Dining hall with zellige floor"><figcaption>The main hall, set for dinner</figcaption></figure>
+      <figure class="shot"><img src="images/interior.jpg" alt="Interior detail at Dar Zitoun"><figcaption>Where the tea is poured</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Visit</p>
+        <h2>Find us in the medina</h2>
+      </div>
+    </div>
+    <div class="visit-grid">
+      <div class="panel">
+        <p><strong>12 Derb el Ferrane</strong><br>Medina, Marrakech 40000</p>
+        <p>Five minutes on foot from Jemaa el-Fna. Tell the taxi to stop at Bab Laksour and we will walk you in.</p>
+        <ul class="hours">
+          <li><span>Monday to Thursday</span><b>12:00 &ndash; 23:00</b></li>
+          <li><span>Friday and Saturday</span><b>12:00 &ndash; 00:30</b></li>
+          <li><span>Sunday</span><b>12:00 &ndash; 22:00</b></li>
+        </ul>
+        <a class="map-link" href="https://www.openstreetmap.org/?mlat=31.6295&amp;mlon=-7.9811#map=17/31.6295/-7.9811" target="_blank" rel="noopener">Open the map &rarr;</a>
+      </div>
+      <div class="panel">
+        <p class="eyebrow">Book</p>
+        <h3 style="color:var(--cream);margin-bottom:10px">Tables for two to twelve</h3>
+        <p>Message us on WhatsApp with the day, the time and how many of you. We answer within the hour, every day.</p>
+        <a class="btn btn-wa" href="https://wa.me/212694136313" target="_blank" rel="noopener" style="margin-top:8px">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+          Book on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Reviews</p>
+        <h2>What guests say</h2>
+      </div>
+    </div>
+    <div class="reviews">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The sea bream was the best fish we ate in Morocco. We came back twice in one week.&rdquo;</p><b>Claire &middot; Lyon</b></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;A quiet courtyard after the noise of the square. The tea service alone is worth the walk.&rdquo;</p><b>Tom &middot; Manchester</b></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;We booked on WhatsApp in the morning and had a table by the fountain that evening.&rdquo;</p><b>Sofia &middot; Madrid</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="section book" id="book">
+  <div class="wrap">
+    <p class="eyebrow">Tonight</p>
+    <h2>There is a table with your name on it</h2>
+    <p>Send us a message and we will hold it for twenty minutes past the hour.</p>
+    <div class="book-actions">
+      <a class="btn btn-wa" href="https://wa.me/212694136313" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+        Book a table
+      </a>
+      <a class="btn btn-ghost" href="tel:+212694136313">Call the house</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>Dar Zitoun &middot; 12 Derb el Ferrane, Marrakech &middot; +212 6 94 13 63 13</span>
+    <span>Sample site. Dar Zitoun is a fictional restaurant, built to show the format.</span>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-ghost" href="tel:+212694136313">Call</a>
+  <a class="btn btn-wa" href="https://wa.me/212694136313" target="_blank" rel="noopener">Book a table</a>
+</div>
+
+</body>
+</html>
