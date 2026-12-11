@@ -92,6 +92,8 @@ html[lang="ar"] h1, html[lang="ar"] h2 { letter-spacing: 0; line-height: 1.35; }
   display: grid; place-items: center;
 }
 .side-slot { aspect-ratio: 4 / 3; border-radius: var(--radius); }
+/* once a real photo is in place the dashed placeholder frame goes away */
+.slot:has(img) { border-color: transparent; }
 .slot img { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; z-index: 1; }
 .slot-hint { display: grid; justify-items: center; gap: .3rem; color: var(--gold-soft); text-align: center; padding: 1rem; }
 .slot-hint svg { width: 38px; height: 38px; }
@@ -173,3 +175,4 @@ input[type="date"] { color-scheme: dark; }
   html { scroll-behavior: auto; }
   .menu-item { animation: none; }
 }
+
